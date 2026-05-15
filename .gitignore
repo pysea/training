@@ -11,9 +11,6 @@ __pycache__/
 # MkDocs build output (regenerated from source via `mkdocs build`)
 site/
 
-# Claude Code — user-specific settings (allow shared .claude/settings.json)
-.claude/settings.local.json
-
 # Marp / deck export outputs (if you produce PPTX/PDF locally)
 decks-output/
 *.pptx.bak

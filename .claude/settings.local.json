@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.anthropic.com)",
+      "Bash(python3 -c \"import mkdocs\")",
+      "Bash(uv --version)",
+      "Bash(uv pip *)",
+      "Bash(grep -oE '<pre[^>]*>.{0,200}' /Users/bomar/00-projects/02-claude/traning/site/foundation/F2-prompting-essentials/index.html)",
+      "Bash(pkill -9 -f \"mkdocs serve\")",
+      "Bash(git config *)",
+      "Bash(git var *)",
+      "Bash(git check-ignore *)",
+      "Read(//Users/bomar/**)",
+      "Read(//Users/bomar/.config/git/**)",
+      "Bash(git add *)"
+    ]
+  }
+}
