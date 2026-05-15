@@ -1,0 +1,44 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# MkDocs build output (regenerated from source via `mkdocs build`)
+site/
+
+# Claude Code — user-specific settings (allow shared .claude/settings.json)
+.claude/settings.local.json
+
+# Marp / deck export outputs (if you produce PPTX/PDF locally)
+decks-output/
+*.pptx.bak
+
+# Node / npm (if you install Marp CLI locally instead of globally)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Logs and temp
+*.log
+.tmp/

@@ -1,0 +1,127 @@
+site_name: Claude Training — IM Global Partners
+site_description: Role-anchored Claude rollout for six teams at IM Global Partners. v0.1 — internal use only.
+site_author: Boris Marchand
+copyright: Internal · IM Global Partners · 2026
+
+docs_dir: program
+site_dir: site
+
+# Critical for file:// (double-click an HTML on a NAS share, no web server):
+# this writes every page as a real .html file with .html extensions in links.
+use_directory_urls: false
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tabs.link
+    - content.tooltips
+  palette:
+    scheme: default
+    primary: custom
+    accent: custom
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/git-alt
+
+extra_css:
+  - assets/stylesheets/imgp-brand.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+  - pymdownx.mark
+  - pymdownx.caret
+  - pymdownx.keys
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+
+  - Program design:
+      - Audience & competency map: 01-audience-and-competency-map.md
+      - Evaluation plan: 02-evaluation-plan.md
+      - Facilitator playbook: 03-facilitator-playbook.md
+
+  - Foundation:
+      - F1 — Claude 101: foundation/F1-claude-101.md
+      - F2 — Prompting essentials: foundation/F2-prompting-essentials.md
+      - F3 — Choosing the right model: foundation/F3-choosing-the-right-model.md
+      - F4 — Evaluating outputs: foundation/F4-evaluating-outputs.md
+      - F5 — Responsible use: foundation/F5-responsible-use.md
+
+  - Product surface:
+      - P1 — Claude on the web: products/P1-claude-web.md
+      - P2 — Claude Desktop & Cowork: products/P2-claude-desktop-cowork.md
+      - P3 — Claude Design: products/P3-claude-design.md
+      - P4 — Claude Office Add-in: products/P4-claude-office-addin.md
+      - Features:
+          - Artifacts: products/P5-features/artifacts.md
+          - Projects: products/P5-features/projects.md
+          - Skills: products/P5-features/skills.md
+          - Memory: products/P5-features/memory.md
+          - Files & Connectors: products/P5-features/files-and-connectors.md
+
+  - Role playbooks:
+      - Finance / Accounting: playbooks/finance-accounting.md
+      - Research: playbooks/research.md
+      - Marketing: playbooks/marketing.md
+      - Legal: playbooks/legal.md
+      - Client Services: playbooks/client-services.md
+      - Sales: playbooks/sales.md
+
+  - Decks:
+      - Kickoff all-hands: decks/kickoff-all-hands.md
+      - Prompting workshop (Week 1): decks/prompting-workshop.md
+      - Office Add-in workshop (Week 2): decks/office-addin-workshop.md
+      - Per-team launch (Week 3 template): decks/per-team-launch.md
+
+  - Reinforcement:
+      - Spacing schedule: reinforcement/spacing-schedule.md
+      - Slack / Teams nudge bank: reinforcement/slack-nudge-bank.md
+      - Office hours playbook: reinforcement/office-hours-playbook.md
+      - Manager briefs: reinforcement/manager-briefs.md
+
+  - References: references.md
+
+extra:
+  generator: false
+  status:
+    new: Recently added
+    deprecated: Deprecated
